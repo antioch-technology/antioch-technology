@@ -5,6 +5,11 @@
 <h1 align="center">Antioch Technology</h1>
 
 <p align="center">
+  <strong>Türkçe</strong> ·
+  <a href="https://github.com/antioch-technology/antioch-technology/blob/main/README.en.md"><strong>English</strong></a>
+</p>
+
+<p align="center">
   <strong>Saha operasyonları ile yönetim ekranlarını buluşturan, bağlantı kesintilerine dayanıklı kurumsal yazılım ve yerel öncelikli (Local-First) sistem mimarileri.</strong>
 </p>
 
